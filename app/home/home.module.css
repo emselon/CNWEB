@@ -1,0 +1,85 @@
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  height: 100px;
+  position: sticky;
+  top: 0;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  width: 30%;
+  margin-top: -30px;
+}
+
+.btnHeader {
+  display: flex;
+  gap: 10px;
+}
+
+.btn1 {
+  width: 250px;
+  height: 40px;
+  background-color: rgba(239, 235, 235, 0.825);
+  border-radius: 10px;
+  border: none;
+}
+
+.btn2 {
+  width: 250px;
+  height: 40px;
+  background-color: rgb(255, 214, 10);
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.banner {
+  width: 100%;
+  object-fit: cover;
+}
+
+.addressInput {
+  width: 400px;
+  height: 40px;
+  padding: 0 15px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  margin-top: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 50px;
+}
+
+.grid img {
+  width: 270px;
+  height: 270px;
+  object-fit: cover;
+  border-radius: 6px;
+  transition: 1.02;
+}
+
+.grid div:hover {
+  transform: scale(1.02);
+}
+
+.moreBtn {
+  margin: 40px auto;
+  display: block;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #4e8af7, #275bd8);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}

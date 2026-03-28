@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 22, "column": 0}, "map": {"version":3,"sources":["file:///F:/NextJS/Archive/app/admin/page.tsx"],"sourcesContent":["import styles from \"./admin.module.css\";\n\nexport default function AdminPage() {\n  return (\n    <div>\n      <div className={styles.statsGrid}>\n        <div className={styles.statCard}>\n          <h2>1500</h2>\n          <p>Tổng Sản Phẩm</p>\n        </div>\n\n        <div className={styles.statCard}>\n          <h2>9999</h2>\n          <p>Đơn Hàng</p>\n        </div>\n\n        <div className={styles.statCard}>\n          <h2>9,999</h2>\n          <p>Khách Hàng</p>\n        </div>\n\n        <div className={styles.statCard}>\n          <h2>9999B</h2>\n          <p>Doanh Thu</p>\n        </div>\n      </div>\n    </div>\n  );\n}"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBACE,8OAAC;kBACC,cAAA,8OAAC;YAAI,WAAW,uJAAM,CAAC,SAAS;;8BAC9B,8OAAC;oBAAI,WAAW,uJAAM,CAAC,QAAQ;;sCAC7B,8OAAC;sCAAG;;;;;;sCACJ,8OAAC;sCAAE;;;;;;;;;;;;8BAGL,8OAAC;oBAAI,WAAW,uJAAM,CAAC,QAAQ;;sCAC7B,8OAAC;sCAAG;;;;;;sCACJ,8OAAC;sCAAE;;;;;;;;;;;;8BAGL,8OAAC;oBAAI,WAAW,uJAAM,CAAC,QAAQ;;sCAC7B,8OAAC;sCAAG;;;;;;sCACJ,8OAAC;sCAAE;;;;;;;;;;;;8BAGL,8OAAC;oBAAI,WAAW,uJAAM,CAAC,QAAQ;;sCAC7B,8OAAC;sCAAG;;;;;;sCACJ,8OAAC;sCAAE;;;;;;;;;;;;;;;;;;;;;;;AAKb"}}]
+}

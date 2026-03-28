@@ -1,0 +1,36 @@
+/* [project]/Archive/app/admin/layoutadmin.module.css [app-client] (css) */
+.layoutadmin-module__4vSVqq__container {
+  min-height: 100vh;
+  display: flex;
+}
+
+.layoutadmin-module__4vSVqq__sidebar {
+  color: #fff;
+  background-color: #0c7a9b;
+  width: 250px;
+  padding: 20px;
+}
+
+.layoutadmin-module__4vSVqq__main {
+  background-color: #f5f5f5;
+  flex: 1;
+  padding: 30px;
+}
+
+.layoutadmin-module__4vSVqq__menu {
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+  display: flex;
+}
+
+.layoutadmin-module__4vSVqq__link {
+  color: #fff;
+  text-decoration: none;
+}
+
+.layoutadmin-module__4vSVqq__link:hover {
+  opacity: .7;
+}
+
+/*# sourceMappingURL=Archive_app_admin_layoutadmin_module_0aea9d4f.css.map*/

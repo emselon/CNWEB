@@ -1,0 +1,13 @@
+__turbopack_load_page_chunks__("/_error", [
+  "static/chunks/3287a_next_dist_compiled_e9eb5a8a._.js",
+  "static/chunks/3287a_next_dist_shared_lib_668129d7._.js",
+  "static/chunks/3287a_next_dist_client_6e415d1f._.js",
+  "static/chunks/3287a_next_dist_5d87a6d7._.js",
+  "static/chunks/node_modules_next_2fe11b48._.js",
+  "static/chunks/[next]_entry_page-loader_ts_43b523b5._.js",
+  "static/chunks/3287a_react-dom_9b473fec._.js",
+  "static/chunks/3287a_85c0c27e._.js",
+  "static/chunks/[root-of-the-server]__103bfcb9._.js",
+  "static/chunks/Archive_pages__error_2da965e7._.js",
+  "static/chunks/turbopack-Archive_pages__error_4b15f3be._.js"
+])

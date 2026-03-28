@@ -1,0 +1,60 @@
+/* [project]/Archive/app/contact/contact.module.css [app-client] (css) */
+.contact-module__gZ1xCa__container {
+  background: #f4f6f8;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 40px;
+  display: flex;
+}
+
+.contact-module__gZ1xCa__title {
+  margin-bottom: 10px;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.contact-module__gZ1xCa__subtitle {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.contact-module__gZ1xCa__card {
+  background: #fff;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  padding: 40px;
+  box-shadow: 0 10px 25px #0000001a;
+}
+
+.contact-module__gZ1xCa__form {
+  flex-direction: column;
+  gap: 15px;
+  display: flex;
+}
+
+.contact-module__gZ1xCa__input, .contact-module__gZ1xCa__textarea {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.contact-module__gZ1xCa__button {
+  color: #fff;
+  cursor: pointer;
+  background: #6f4e37;
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 16px;
+  transition: all .3s;
+}
+
+.contact-module__gZ1xCa__button:hover {
+  opacity: .85;
+}
+
+/*# sourceMappingURL=Archive_app_contact_contact_module_e2516fac.css.map*/

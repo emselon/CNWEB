@@ -1,0 +1,88 @@
+/* [project]/Archive/app/home/home.module.css [app-client] (css) */
+.home-module__cycEpa__container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.home-module__cycEpa__header {
+  background: #fff;
+  justify-content: space-between;
+  align-items: center;
+  height: 100px;
+  display: flex;
+  position: sticky;
+  top: 0;
+}
+
+.home-module__cycEpa__logo {
+  width: 30%;
+  margin-top: -30px;
+}
+
+.home-module__cycEpa__btnHeader {
+  gap: 10px;
+  display: flex;
+}
+
+.home-module__cycEpa__btn1 {
+  background-color: #efebebd2;
+  border: none;
+  border-radius: 10px;
+  width: 250px;
+  height: 40px;
+}
+
+.home-module__cycEpa__btn2 {
+  cursor: pointer;
+  background-color: #ffd60a;
+  border: none;
+  border-radius: 10px;
+  width: 250px;
+  height: 40px;
+}
+
+.home-module__cycEpa__banner {
+  object-fit: cover;
+  width: 100%;
+}
+
+.home-module__cycEpa__addressInput {
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  width: 400px;
+  height: 40px;
+  margin-top: 10px;
+  padding: 0 15px;
+}
+
+.home-module__cycEpa__grid {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 50px;
+  display: grid;
+}
+
+.home-module__cycEpa__grid img {
+  object-fit: cover;
+  width: 270px;
+  height: 270px;
+  transition: 1.02;
+  border-radius: 6px;
+}
+
+.home-module__cycEpa__grid div:hover {
+  transform: scale(1.02);
+}
+
+.home-module__cycEpa__moreBtn {
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(135deg, #4e8af7, #275bd8);
+  border: none;
+  border-radius: 8px;
+  margin: 40px auto;
+  padding: 10px 20px;
+  display: block;
+}
+
+/*# sourceMappingURL=Archive_app_home_home_module_a7130e73.css.map*/

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/Archive/app/admin/layoutadmin.module.css [app-rsc] (css module)"],"sourcesContent":["__turbopack_context__.v({\n  \"container\": \"layoutadmin-module__4vSVqq__container\",\n  \"link\": \"layoutadmin-module__4vSVqq__link\",\n  \"main\": \"layoutadmin-module__4vSVqq__main\",\n  \"menu\": \"layoutadmin-module__4vSVqq__menu\",\n  \"sidebar\": \"layoutadmin-module__4vSVqq__sidebar\",\n});\n"],"names":[],"mappings":"AAAA;AACA;AACA;AACA;AACA;AACA;AACA"}},
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///F:/NextJS/Archive/app/admin/layout.tsx"],"sourcesContent":["import { ReactNode } from \"react\";\nimport styles from \"./layoutadmin.module.css\";\nimport Sidebar from \"./Sidebar\";\n\nexport default function AdminLayout({\n  children,\n}: {\n  children: ReactNode;\n}) {\n  return (\n    <div className={styles.container}>\n      <Sidebar />\n      <main className={styles.main}>{children}</main>\n    </div>\n  );\n}"],"names":[],"mappings":";;;;;AACA;;;;;;;;;AAGe,SAAS,YAAY,EAClC,QAAQ,EAGT;IACC,qBACE,8OAAC;QAAI,WAAW,6JAAM,CAAC,SAAS;;0BAC9B,8OAAC;;;;;0BACD,8OAAC;gBAAK,WAAW,6JAAM,CAAC,IAAI;0BAAG;;;;;;;;;;;;AAGrC"}}]
+}

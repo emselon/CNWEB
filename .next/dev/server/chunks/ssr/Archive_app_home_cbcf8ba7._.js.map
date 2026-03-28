@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/Archive/app/home/home.module.css [app-rsc] (css module)"],"sourcesContent":["__turbopack_context__.v({\n  \"addressInput\": \"home-module__cycEpa__addressInput\",\n  \"banner\": \"home-module__cycEpa__banner\",\n  \"btn1\": \"home-module__cycEpa__btn1\",\n  \"btn2\": \"home-module__cycEpa__btn2\",\n  \"btnHeader\": \"home-module__cycEpa__btnHeader\",\n  \"container\": \"home-module__cycEpa__container\",\n  \"grid\": \"home-module__cycEpa__grid\",\n  \"header\": \"home-module__cycEpa__header\",\n  \"logo\": \"home-module__cycEpa__logo\",\n  \"moreBtn\": \"home-module__cycEpa__moreBtn\",\n});\n"],"names":[],"mappings":"AAAA;AACA;AACA;AACA;AACA;AACA;AACA;AACA;AACA;AACA;AACA;AACA"}},
+    {"offset": {"line": 19, "column": 0}, "map": {"version":3,"sources":["file:///F:/NextJS/Archive/app/home/layout.tsx"],"sourcesContent":["import \"./home.module.css\";\nimport type { Metadata } from \"next\";\n\nexport const metadata: Metadata = {\n  title: \"Befood\",\n  description: \"Website đặt đồ ăn\",\n};\n\nexport default function RootLayout({\n  children,\n}: {\n  children: React.ReactNode;\n}) {\n  return (\n    <html lang=\"\">\n      <body>{children}</body>\n    </html>\n  );\n}"],"names":[],"mappings":";;;;;;;AAAA;;;AAGO,MAAM,WAAqB;IAChC,OAAO;IACP,aAAa;AACf;AAEe,SAAS,WAAW,EACjC,QAAQ,EAGT;IACC,qBACE,yPAAC;QAAK,MAAK;kBACT,cAAA,yPAAC;sBAAM;;;;;;;;;;;AAGb"}}]
+}

@@ -1,0 +1,8 @@
+{
+  "app": {
+    "[project]/Archive/app/admin/page": []
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

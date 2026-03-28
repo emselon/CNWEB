@@ -1,0 +1,11 @@
+[00:00:02.789] Server  LOG     ✓ Ready in 2.1s
+[00:00:35.170] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:41.265] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:48.210] Browser LOG     USER: {"exp":1774764700,"iat":1774678300,"id":5,"role":1}
+[00:00:48.210] Browser LOG     ROLE: 1
+[00:00:48.405] Browser LOG     USER: {"exp":1774764700,"iat":1774678300,"id":5,"role":1}
+[00:00:48.405] Browser LOG     ROLE: 1
+[00:00:48.405] Browser LOG     USER: {"exp":1774764700,"iat":1774678300,"id":5,"role":1}
+[00:00:48.405] Browser LOG     ROLE: 1
+[00:01:48.302] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:54.235] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold

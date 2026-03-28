@@ -1,0 +1,147 @@
+/* [project]/Archive/app/home/trang1/bunnuong.css [app-client] (css) */
+#wrapper {
+  width: 1200px;
+  margin: 100px auto auto;
+}
+
+#header {
+  z-index: 1000;
+  background: #fff;
+  justify-content: space-between;
+  align-items: center;
+  width: 1200px;
+  height: 80px;
+  padding: 0 20px;
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.logo {
+  width: 150px;
+}
+
+.header-right {
+  gap: 10px;
+  display: flex;
+}
+
+.search-input {
+  background: #f2f2f2;
+  border: none;
+  border-radius: 10px;
+  width: 250px;
+  height: 40px;
+  padding: 10px;
+}
+
+.login-btn {
+  cursor: pointer;
+  background: #ffd60a;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 15px;
+  font-weight: bold;
+}
+
+.banner {
+  object-fit: cover;
+  width: 1200px;
+  height: 400px;
+}
+
+#main {
+  background: #fff;
+  border-radius: 10px;
+  margin-top: -200px;
+  padding: 30px;
+}
+
+.restaurant-info {
+  margin-bottom: 20px;
+}
+
+.restaurant-info h1 {
+  font-size: 24px;
+}
+
+.more-btn {
+  color: #fff;
+  cursor: pointer;
+  background: #4e8af7;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+}
+
+.more {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+  display: grid;
+}
+
+.more img {
+  border-radius: 5px;
+  width: 100%;
+}
+
+.menu-cart-layout {
+  gap: 40px;
+  margin-top: 30px;
+  display: flex;
+}
+
+.menu-list {
+  flex: 3;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  display: grid;
+}
+
+.food-card {
+  cursor: pointer;
+  background: #fff;
+  border-radius: 10px;
+  transition: all .2s;
+  overflow: hidden;
+  box-shadow: 0 0 5px #0000001a;
+}
+
+.food-card:hover {
+  transform: translateY(-4px);
+}
+
+.food-card img {
+  object-fit: cover;
+  width: 100%;
+  height: 150px;
+}
+
+.food-info {
+  padding: 10px;
+}
+
+.food-info h3 {
+  margin-bottom: 5px;
+  font-size: 16px;
+}
+
+.cart-box {
+  text-align: center;
+  background: #fff;
+  border-radius: 12px;
+  flex: 1;
+  height: fit-content;
+  padding: 30px;
+  box-shadow: 0 0 6px #0000001a;
+}
+
+.cart-icon {
+  width: 120px;
+  margin: 20px 0;
+}
+
+/*# sourceMappingURL=Archive_app_home_trang1_bunnuong_5d170424.css.map*/

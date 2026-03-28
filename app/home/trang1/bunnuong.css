@@ -1,0 +1,161 @@
+#wrapper{
+width:1200px;
+margin:auto;
+margin-top:100px;
+}
+
+/* HEADER */
+
+#header{
+width:1200px;
+height:80px;
+background:white;
+display:flex;
+align-items:center;
+justify-content:space-between;
+position:fixed;
+top:0;
+left:50%;
+transform:translateX(-50%);
+z-index:1000;
+padding:0 20px;
+}
+
+.logo{
+width:150px;
+}
+
+.header-right{
+display:flex;
+gap:10px;
+}
+
+.search-input{
+width:250px;
+height:40px;
+border:none;
+border-radius:10px;
+background:#f2f2f2;
+padding:10px;
+}
+
+.login-btn{
+background:#ffd60a;
+border:none;
+border-radius:10px;
+padding:10px 15px;
+cursor:pointer;
+font-weight:bold;
+}
+
+/* BANNER */
+
+.banner{
+width:1200px;
+height:400px;
+object-fit:cover;
+}
+
+/* MAIN */
+
+#main{
+background:white;
+margin-top:-200px;
+padding:30px;
+border-radius:10px;
+}
+
+.restaurant-info{
+margin-bottom:20px;
+}
+
+.restaurant-info h1{
+font-size:24px;
+}
+
+/* BUTTON */
+
+.more-btn{
+padding:10px 20px;
+background:#4e8af7;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* MORE RESTAURANT */
+
+.more{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+margin-top:20px;
+}
+
+.more img{
+width:100%;
+border-radius:5px;
+}
+
+/* MENU + CART */
+
+.menu-cart-layout{
+display:flex;
+gap:40px;
+margin-top:30px;
+}
+
+/* MENU */
+
+.menu-list{
+flex:3;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.food-card{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 0 5px rgba(0,0,0,0.1);
+cursor:pointer;
+transition:0.2s;
+}
+
+.food-card:hover{
+transform:translateY(-4px);
+}
+
+.food-card img{
+width:100%;
+height:150px;
+object-fit:cover;
+}
+
+.food-info{
+padding:10px;
+}
+
+.food-info h3{
+font-size:16px;
+margin-bottom:5px;
+}
+
+/* CART */
+
+.cart-box{
+flex:1;
+background:white;
+padding:30px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 0 6px rgba(0,0,0,0.1);
+height:fit-content;
+}
+
+.cart-icon{
+width:120px;
+margin:20px 0;
+}

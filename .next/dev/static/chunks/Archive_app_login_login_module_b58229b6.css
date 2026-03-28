@@ -1,0 +1,122 @@
+/* [project]/Archive/app/login/login.module.css [app-client] (css) */
+.login-module__wIw_2q__container {
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  display: flex;
+}
+
+.login-module__wIw_2q__card {
+  background: #fff;
+  border-radius: 20px;
+  width: 380px;
+  padding: 32px;
+  box-shadow: 0 15px 35px #0003;
+}
+
+.login-module__wIw_2q__logo {
+  text-align: center;
+  color: #ff5722;
+  margin-bottom: 10px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.login-module__wIw_2q__title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.login-module__wIw_2q__form {
+  flex-direction: column;
+  gap: 12px;
+  display: flex;
+}
+
+.login-module__wIw_2q__input {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  padding: 12px;
+  font-size: 14px;
+  transition: all .3s;
+}
+
+.login-module__wIw_2q__input:focus {
+  border-color: #ff5722;
+  box-shadow: 0 0 6px #ff572266;
+}
+
+.login-module__wIw_2q__button {
+  color: #fff;
+  cursor: pointer;
+  background: #ff5722;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: bold;
+  transition: all .3s;
+}
+
+.login-module__wIw_2q__button:hover {
+  background: #e64a19;
+}
+
+.login-module__wIw_2q__switchText {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 14px;
+}
+
+.login-module__wIw_2q__switchBtn {
+  color: #ff5722;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-module__wIw_2q__note {
+  text-align: center;
+  color: gray;
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+.login-module__wIw_2q__socialLogin {
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+  display: flex;
+}
+
+.login-module__wIw_2q__btnGoogle, .login-module__wIw_2q__btnPhone {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  transition: all .2s;
+}
+
+.login-module__wIw_2q__btnGoogle {
+  color: #fff;
+  background-color: #db4437;
+}
+
+.login-module__wIw_2q__btnGoogle:hover {
+  background-color: #c1351d;
+}
+
+.login-module__wIw_2q__btnPhone {
+  color: #fff;
+  background-color: #34a853;
+}
+
+.login-module__wIw_2q__btnPhone:hover {
+  background-color: #2c8a44;
+}
+
+/*# sourceMappingURL=Archive_app_login_login_module_b58229b6.css.map*/
